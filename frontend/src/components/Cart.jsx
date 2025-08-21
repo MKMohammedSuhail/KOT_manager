@@ -18,7 +18,7 @@ const Cart = ({ cartItems, onUpdateQuantity, onRemoveItem }) => {
                             <span>Price: ₹{item.price}</span>
                             <button onClick={() => onUpdateQuantity(item.id, item.quantity + 1)}>+</button>
                             <button onClick={() => onUpdateQuantity(item.id, item.quantity - 1)} disabled={item.quantity <= 1}>-</button>
-                            <button onClick={() => onRemoveItem(item.id)}>Remove</button>
+                            <button onClick={() => onRemoveItem(item.id)}>x</button>
                         </li>
                     ))}
                 </ul>
